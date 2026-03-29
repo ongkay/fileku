@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/dev/assets/oh-my-opencode.schema.json",
+
+  // Dioptimalkan untuk sesi coding yang intensif.
+  // Memprioritaskan agent implementasi mendalam dan loop umpan balik yang cepat.
+
+  "agents": {
+    // Orkestrator utama: delegasi paralel yang agresif
+    "sisyphus": {
+      "model": "kimi-for-coding/k2p5",
+      "ultrawork": { "model": "anthropic/claude-opus-4-6", "variant": "max" },
+      "prompt_append": "Delegasikan implementasi sebanyak mungkin ke hephaestus. Paralelkan eksplorasi.",
+    },
+
+    // Pekerja utama: otonomi maksimum untuk tugas coding
+    "hephaestus": {
+      "model": "openai/gpt-5.4",
+      "prompt_append": "Kamu adalah agent implementasi utama. Kuasai codebase. Jelajahi, putuskan, eksekusi. Gunakan LSP dan AST-grep secara agresif.",
+      "permission": { "edit": "allow", "bash": { "git": "allow", "test": "allow" } },
+    },
+
+    // Perencana ringan: perencanaan cepat untuk tugas coding
+    "prometheus": {
+      "model": "opencode/gpt-5-nano",
+      "prompt_append": "Buat rencana yang ringkas. Fokus pada struktur file dan keputusan kunci.",
+    },
+
+    // Debugging dan arsitektur
+    "oracle": { "model": "openai/gpt-5.4", "variant": "high" },
+
+    // Pencarian docs yang cepat
+    "librarian": { "model": "github-copilot/grok-code-fast-1" },
+
+    // Navigasi codebase yang cepat
+    "explore": { "model": "github-copilot/grok-code-fast-1" },
+
+    // Pekerjaan frontend dan visual
+    "multimodal-looker": { "model": "google/gemini-3.1-pro" },
+
+    // Peninjauan rencana: beban tambahan seminimal mungkin
+    "metis": { "model": "opencode/gpt-5-nano" },
+
+    // Fokus pada code review
+    "momus": { "prompt_append": "Fokus pada kualitas kode, edge case, dan cakupan test." },
+
+    // Sesi coding jangka panjang
+    "atlas": {},
+
+    // Perbaikan cepat dan tugas kecil
+    "sisyphus-junior": { "model": "opencode/gpt-5-nano" },
+  },
+
+  "categories": {
+    // Perubahan kecil: secepat mungkin
+    "quick": { "model": "opencode/gpt-5-nano" },
+
+    // Tugas coding standar: cepat dengan kualitas yang baik
+    "unspecified-low": { "model": "anthropic/claude-sonnet-4-6" },
+
+    // Refactor kompleks: kualitas terbaik
+    "unspecified-high": { "model": "openai/gpt-5.3-codex" },
+
+    // Pekerjaan visual
+    "visual-engineering": { "model": "google/gemini-3.1-pro", "variant": "high" },
+
+    // Pekerjaan otonom yang mendalam
+    "deep": { "model": "openai/gpt-5.3-codex" },
+
+    // Keputusan arsitektur
+    "ultrabrain": { "model": "openai/gpt-5.4", "variant": "xhigh" },
+  },
+
+  // Concurrency tinggi untuk kerja agent paralel
+  "background_task": {
+    "defaultConcurrency": 8,
+    "providerConcurrency": {
+      "anthropic": 5,
+      "openai": 5,
+      "google": 10,
+      "github-copilot": 10,
+      "opencode": 15,
+    },
+  },
+
+  // Aktifkan semua bantuan untuk pekerjaan coding
+  "hashline_edit": true,
+  "experimental": { "aggressive_truncation": true, "task_system": true },
+}

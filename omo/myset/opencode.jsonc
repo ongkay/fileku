@@ -1,0 +1,61 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "oh-my-openagent@latest"
+    // "opencode-antigravity-auth@latest",
+    // "@tarquinen/opencode-dcp@latest"
+  ],
+  "mcp": {
+    "gh_grep": {
+      "type": "remote",
+      "url": "https://mcp.grep.app"
+    },
+    "context7": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "ctx7sk-223a1d1a-707d-44ef-a4c9-daed31d69505"
+      ],
+      "enabled": true
+    },
+    "next-devtools": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "next-devtools-mcp@latest"
+      ],
+      "enabled": true,
+      "environment": {}
+    },
+    "supabase": {
+      "type": "remote",
+      "url": "https://mcp.supabase.com/mcp?project_ref=jcoedtcmirpsdomggynm",
+      "headers": {
+        "Authorization": "Bearer sbp_56378ac90ed76328907b4e4f49890d5e87688c1f"
+      }
+    },
+    "appwrite-docs": {
+      "type": "remote",
+      "enabled": true,
+      "url": "https://mcp-for-docs.appwrite.io"
+    },
+    "appwrite": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "mcp-server-appwrite",
+        "--sites"
+      ],
+      "enabled": false,
+      "environment": {
+        "APPWRITE_PROJECT_ID": "your-project-id",
+        "APPWRITE_API_KEY": "your-api-key",
+        "APPWRITE_ENDPOINT": "https://<REGION>.cloud.appwrite.io/v1"
+      }
+    }
+  }
+}
