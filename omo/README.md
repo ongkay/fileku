@@ -1,25 +1,25 @@
 > [!TIP]
-> **Building in Public**
+> **Membangun secara publik**
 >
-> The maintainer builds and maintains oh-my-opencode in real-time with Jobdori, an AI assistant built on a heavily customized fork of OpenClaw.
-> Every feature, every fix, every issue triage — live in our Discord.
+> Maintainer membangun dan memelihara oh-my-opencode secara langsung bersama Jobdori, asisten AI yang dibangun di atas fork OpenClaw yang sangat dimodifikasi.
+> Setiap fitur, setiap perbaikan, setiap triase isu — semuanya berlangsung di Discord kami.
 >
 > [![Building in Public](./.github/assets/building-in-public.png)](https://discord.gg/PUwSMR9XNk)
 >
-> [**→ Watch it happen in #building-in-public**](https://discord.gg/PUwSMR9XNk)
+> [**→ Lihat prosesnya di #building-in-public**](https://discord.gg/PUwSMR9XNk)
 
 > [!NOTE]
 >
 > [![Sisyphus Labs - Sisyphus is the agent that codes like your team.](./.github/assets/sisyphuslabs.png?v=2)](https://sisyphuslabs.ai)
-> > **We're building a fully productized version of Sisyphus to define the future of frontier agents. <br />Join the waitlist [here](https://sisyphuslabs.ai).**
+> > **Kami sedang membangun versi Sisyphus yang benar-benar siap produksi untuk mendefinisikan masa depan frontier agents. <br />Gabung daftar tunggu [di sini](https://sisyphuslabs.ai).**
 
 > [!TIP]
-> Be with us!
+> Bergabunglah dengan kami!
 >
-> | [<img alt="Discord link" src="https://img.shields.io/discord/1452487457085063218?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=flat-square" width="156px" />](https://discord.gg/PUwSMR9XNk) | Join our [Discord community](https://discord.gg/PUwSMR9XNk) to connect with contributors and fellow `oh-my-opencode` users. |
+> | [<img alt="Discord link" src="https://img.shields.io/discord/1452487457085063218?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=flat-square" width="156px" />](https://discord.gg/PUwSMR9XNk) | Bergabunglah dengan [komunitas Discord](https://discord.gg/PUwSMR9XNk) untuk terhubung dengan kontributor dan sesama pengguna `oh-my-opencode`. |
 > | :-----| :----- |
-> | [<img alt="X link" src="https://img.shields.io/badge/Follow-%40justsisyphus-00CED1?style=flat-square&logo=x&labelColor=black" width="156px" />](https://x.com/justsisyphus) | News and updates for `oh-my-opencode` used to be posted on my X account. <br /> Since it was suspended mistakenly, [@justsisyphus](https://x.com/justsisyphus) now posts updates on my behalf. |
-> | [<img alt="GitHub Follow" src="https://img.shields.io/github/followers/code-yeongyu?style=flat-square&logo=github&labelColor=black&color=24292f" width="156px" />](https://github.com/code-yeongyu) | Follow [@code-yeongyu](https://github.com/code-yeongyu) on GitHub for more projects. |
+> | [<img alt="X link" src="https://img.shields.io/badge/Follow-%40justsisyphus-00CED1?style=flat-square&logo=x&labelColor=black" width="156px" />](https://x.com/justsisyphus) | Berita dan pembaruan `oh-my-opencode` dulu diposting di akun X saya. <br /> Karena akun itu salah ditangguhkan, [@justsisyphus](https://x.com/justsisyphus) kini memposting pembaruan atas nama saya. |
+> | [<img alt="GitHub Follow" src="https://img.shields.io/github/followers/code-yeongyu?style=flat-square&logo=github&labelColor=black&color=24292f" width="156px" />](https://github.com/code-yeongyu) | Ikuti [@code-yeongyu](https://github.com/code-yeongyu) di GitHub untuk proyek lainnya. |
 
 <!-- <CENTERED SECTION FOR GITHUB DISPLAY> -->
 
@@ -32,11 +32,11 @@
 
 </div>
 
-> Anthropic [**blocked OpenCode because of us.**](https://x.com/thdxr/status/2010149530486911014) **Yes this is true.**
-> They want you locked in. Claude Code's a nice prison, but it's still a prison.
+> Anthropic [memblokir OpenCode karena kami.](https://x.com/thdxr/status/2010149530486911014) **Ya, ini benar.**
+> Mereka ingin kamu terkunci. Claude Code memang penjara yang bagus, tapi tetap penjara.
 >
-> We don't do lock-in here. We ride every model. Claude / Kimi / GLM for orchestration. GPT for reasoning. Minimax for speed. Gemini for creativity.
-> The future isn't picking one winner—it's orchestrating them all. Models get cheaper every month. Smarter every month. No single provider will dominate. We're building for that open market, not their walled gardens.
+> Kami tidak bermain lock-in di sini. Kami menjalankan semua model. Claude / Kimi / GLM untuk orkestrasi. GPT untuk reasoning. Minimax untuk kecepatan. Gemini untuk kreativitas.
+> Masa depan bukan memilih satu pemenang — melainkan mengorkestrasi semuanya. Model makin murah tiap bulan. Makin cerdas tiap bulan. Tidak ada satu penyedia yang akan mendominasi. Kami membangun untuk pasar terbuka itu, bukan taman berdinding mereka.
 
 <div align="center">
 
@@ -49,113 +49,129 @@
 [![License](https://img.shields.io/badge/license-SUL--1.0-white?labelColor=black&style=flat-square)](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/LICENSE.md)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/code-yeongyu/oh-my-openagent)
 
-[English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-cn.md)
+[English](README.md) | [Indonesia](README-id.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-cn.md)
 
 </div>
 
 <!-- </CENTERED SECTION FOR GITHUB DISPLAY> -->
 
-## Reviews
+## Ulasan
 
-> "It made me cancel my Cursor subscription. Unbelievable things are happening in the open source community." - [Arthur Guiot](https://x.com/arthur_guiot/status/2008736347092382053?s=20)
+> "Itu membuat saya membatalkan langganan Cursor saya. Hal-hal luar biasa sedang terjadi di komunitas open source." - [Arthur Guiot](https://x.com/arthur_guiot/status/2008736347092382053?s=20)
 
-> "If Claude Code does in 7 days what a human does in 3 months, Sisyphus does it in 1 hour. It just works until the task is done. It is a discipline agent." <br/>- B, Quant Researcher
+> "Kalau Claude Code menyelesaikan sesuatu dalam 7 hari yang butuh 3 bulan bagi manusia, Sisyphus menyelesaikannya dalam 1 jam. Dia terus bekerja sampai tugas selesai. Dia adalah agent disiplin." <br/>- B, Quant Researcher
 
-> "Knocked out 8000 eslint warnings with Oh My Opencode, just in a day" <br/>- [Jacob Ferrari](https://x.com/jacobferrari_/status/2003258761952289061)
+> "Menyapu 8000 peringatan eslint dengan Oh My Opencode, hanya dalam satu hari" <br/>- [Jacob Ferrari](https://x.com/jacobferrari_/status/2003258761952289061)
 
-> "I converted a 45k line tauri app into a SaaS web app overnight using Ohmyopencode and ralph loop. Started with interview me prompt, asked it for ratings and recommendations on the questions. It was amazing to watch it work and to wake up this morning to a mostly working website!" - [James Hargis](https://x.com/hargabyte/status/2007299688261882202)
+> "Saya mengonversi aplikasi tauri 45k baris menjadi aplikasi web SaaS semalaman menggunakan Ohmyopencode dan ralph loop. Saya mulai dengan prompt interview me, lalu memintanya memberi rating dan rekomendasi atas pertanyaannya. Sangat menyenangkan melihatnya bekerja dan bangun pagi ini dengan situs yang sebagian besar sudah berjalan!" - [James Hargis](https://x.com/hargabyte/status/2007299688261882202)
 
-> "use oh-my-opencode, you will never go back" <br/>- [d0t3ch](https://x.com/d0t3ch/status/2001685618200580503)
+> "pakai oh-my-opencode, kamu tidak akan pernah balik lagi" <br/>- [d0t3ch](https://x.com/d0t3ch/status/2001685618200580503)
 
-> "I haven't really been able to articulate exactly what makes it so great yet, but the development experience has reached a completely different dimension." - [
+> "Saya belum benar-benar bisa mengartikulasikan tepatnya apa yang membuatnya begitu hebat, tapi pengalaman develop-nya sudah mencapai dimensi yang benar-benar berbeda." - [
 苔硯:こけすずり](https://x.com/kokesuzuri/status/2008532913961529372?s=20)
 
-> "Experimenting with open code, oh my opencode and supermemory this weekend to build some minecraft/souls-like abomination."
-> "Asking it to add crouch animations while I go take my post-lunch walk. [Video]" - [MagiMetal](https://x.com/MagiMetal/status/2005374704178373023)
+> "Mencoba open code, oh my opencode, dan supermemory akhir pekan ini untuk membangun monster minecraft/souls-like."
+> "Memintanya menambahkan animasi crouch sementara saya pergi jalan setelah makan siang. [Video]" - [MagiMetal](https://x.com/MagiMetal/status/2005374704178373023)
 
-> "You guys should pull this into core and recruit him. Seriously. It's really, really, really good." <br/>- Henning Kilset
+> "Kalian harus memasukkan ini ke core dan merekrut dia. Serius. Ini benar-benar, benar-benar bagus." <br/>- Henning Kilset
 
-> "Hire @yeon_gyu_kim if you can convince him, this dude has revolutionized opencode." <br/>- [mysticaltech](https://x.com/mysticaltech/status/2001858758608376079)
+> "Rekrut @yeon_gyu_kim kalau kamu bisa meyakinkannya, orang ini sudah merevolusi opencode." <br/>- [mysticaltech](https://x.com/mysticaltech/status/2001858758608376079)
 
-> "Oh My OpenCode Is Actually Insane" - [YouTube - Darren Builds AI](https://www.youtube.com/watch?v=G_Snfh2M41M)
+> "Oh My OpenCode Itu Benar-benar Gila" - [YouTube - Darren Builds AI](https://www.youtube.com/watch?v=G_Snfh2M41M)
 
 ---
 
 # Oh My OpenCode
 
-You're juggling Claude Code, Codex, random OSS models. Configuring workflows. Debugging agents.
+Kamu sedang mengelola Claude Code, Codex, dan model OSS acak.
+Mengonfigurasi alur kerja. Men-debug agent.
 
-We did the work. Tested everything. Kept what actually shipped.
+Kami sudah mengerjakan semuanya. Menguji semuanya. Menyimpan yang benar-benar terbukti berguna.
 
-Install OmO. Type `ultrawork`. Done.
+Pasang OmO. Ketik `ultrawork`. Selesai.
 
 
-## Installation
+## Instalasi
 
-### For Humans
+### Untuk Manusia
 
-Copy and paste this prompt to your LLM agent (Claude Code, AmpCode, Cursor, etc.):
+Salin dan tempel prompt ini ke sesi agent LLM kamu (Claude Code, AmpCode, Cursor, dll):
 
 ```
-Install and configure oh-my-opencode by following the instructions here:
+Install and configure oh-my-openagent by following the instructions here:
 https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/refs/heads/dev/docs/guide/installation.md
 ```
 
-Or read the [Installation Guide](docs/guide/installation.md), but seriously, let an agent do it. Humans fat-finger configs.
+Atau baca [Panduan Instalasi](docs/guide/installation-id.md), tapi serius, biarkan agent yang mengerjakannya. Manusia sering salah ketik konfigurasi.
 
-### For LLM Agents
+### Untuk Agent LLM
 
-Fetch the installation guide and follow it:
+Ambil panduan instalasi dan ikuti:
 
 ```bash
 curl -s https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/refs/heads/dev/docs/guide/installation.md
 ```
 
-**Note**: Use the published package and binary name `oh-my-opencode`. Inside `opencode.json`, the compatibility layer now prefers the plugin entry `oh-my-openagent`, while legacy `oh-my-opencode` entries still load with a warning. Plugin config files still commonly use `oh-my-opencode.json` or `oh-my-opencode.jsonc`, and both legacy and renamed basenames are recognized during the transition.
+**Catatan**: Gunakan nama package dan binary yang dipublikasikan `oh-my-opencode`. Di dalam `opencode.json`, compatibility layer sekarang lebih memprioritaskan plugin entry `oh-my-openagent`, sementara entry lama `oh-my-opencode` masih dimuat dengan peringatan. File config plugin masih sering memakai `oh-my-opencode.json` atau `oh-my-opencode.jsonc`, dan selama masa transisi baik basename lama maupun yang baru tetap dikenali.
 
 ---
 
-## Skip This README
+## Lewati README Ini
 
-We're past the era of reading docs. Just paste this into your agent:
+Kita sudah melewati era membaca dokumentasi. Cukup tempel ini ke agent kamu:
 
 ```
 Read this and tell me why it's not just another boilerplate: https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/refs/heads/dev/README.md
 ```
 
-## Highlights
+## Sorotan
+
+## Urutan Belajar
+
+Kalau kamu baru pertama kali membaca docs ini, urutan berikut paling enak untuk dipelajari:
+
+1. [README-id.md](README-id.md) — gambaran besar proyek, filosofi, dan fitur utamanya
+2. [docs/guide/overview-id.md](docs/guide/overview-id.md) — memahami agent, mode kerja, dan konsep orkestrasi
+3. [docs/guide/installation-id.md](docs/guide/installation-id.md) — memasang dan menyiapkan environment
+4. [docs/guide/orchestration-id.md](docs/guide/orchestration-id.md) — memahami alur `@plan`, `/start-work`, dan `ulw`
+5. [docs/guide/agent-model-matching-id.md](docs/guide/agent-model-matching-id.md) — memahami kenapa agent tertentu cocok dengan model tertentu
+6. [docs/reference/features-id.md](docs/reference/features-id.md) — melihat katalog fitur lengkap saat kamu mulai eksplor lebih dalam
+7. [docs/reference/configuration-id.md](docs/reference/configuration-id.md) — mengubah konfigurasi kalau kamu mulai ingin oprek setup sendiri
+8. [docs/reference/cli-id.md](docs/reference/cli-id.md) — pegangan cepat untuk command CLI
+9. [docs/manifesto-id.md](docs/manifesto-id.md) — memahami filosofi besar proyek ini
+10. [docs/troubleshooting/ollama-id.md](docs/troubleshooting/ollama-id.md) dan [docs/model-capabilities-maintenance-id.md](docs/model-capabilities-maintenance-id.md) — bacaan khusus jika kamu butuh troubleshooting atau ingin memahami sisi internal
 
 ### 🪄 `ultrawork`
 
-You're actually reading this? Wild.
+Kamu benar-benar membaca ini? Luar biasa.
 
-Install. Type `ultrawork` (or `ulw`). Done.
+Pasang. Ketik `ultrawork` (atau `ulw`). Selesai.
 
-Everything below, every feature, every optimization, you don't need to know it. It just works.
+Semua yang di bawah ini, setiap fitur, setiap optimisasi, kamu tidak perlu mengetahuinya. Semuanya bekerja.
 
-Even only with following subscriptions, ultrawork will work well (this project is not affiliated, this is just personal recommendation):
+Bahkan hanya dengan subscription berikut, `ultrawork` sudah akan bekerja dengan baik (proyek ini tidak berafiliasi, ini hanya rekomendasi pribadi):
 - [ChatGPT Subscription ($20)](https://chatgpt.com/)
-- [Kimi Code Subscription ($0.99) (*only this month)](https://www.kimi.com/kimiplus/sale)
+- [Kimi Code Subscription ($0.99) (*hanya bulan ini)](https://www.kimi.com/kimiplus/sale)
 - [GLM Coding Plan ($10)](https://z.ai/subscribe)
-- If you are eligible for pay-per-token, using kimi and gemini models won't cost you that much.
+- Jika kamu memenuhi syarat pay-per-token, memakai model Kimi dan Gemini tidak akan terlalu mahal.
 
-|       | Feature                                                  | What it does                                                                                                                                                                                                     |
-| :---: | :------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   🤖   | **Discipline Agents**                                    | Sisyphus orchestrates Hephaestus, Oracle, Librarian, Explore. A full AI dev team in parallel.                                                                                                                    |
-|   ⚡   | **`ultrawork` / `ulw`**                                  | One word. Every agent activates. Doesn't stop until done.                                                                                                                                                        |
-|   🚪   | **[IntentGate](https://factory.ai/news/terminal-bench)** | Analyzes true user intent before classifying or acting. No more literal misinterpretations.                                                                                                                      |
-|   🔗   | **Hash-Anchored Edit Tool**                              | `LINE#ID` content hash validates every change. Zero stale-line errors. Inspired by [oh-my-pi](https://github.com/can1357/oh-my-pi). [The Harness Problem →](https://blog.can.ac/2026/02/12/the-harness-problem/) |
-|   🛠️   | **LSP + AST-Grep**                                       | Workspace rename, pre-build diagnostics, AST-aware rewrites. IDE precision for agents.                                                                                                                           |
-|   🧠   | **Background Agents**                                    | Fire 5+ specialists in parallel. Context stays lean. Results when ready.                                                                                                                                         |
-|   📚   | **Built-in MCPs**                                        | Exa (web search), Context7 (official docs), Grep.app (GitHub search). Always on.                                                                                                                                 |
-|   🔁   | **Ralph Loop / `/ulw-loop`**                             | Self-referential loop. Doesn't stop until 100% done.                                                                                                                                                             |
-|   ✅   | **Todo Enforcer**                                        | Agent goes idle? System yanks it back. Your task gets done, period.                                                                                                                                              |
-|   💬   | **Comment Checker**                                      | No AI slop in comments. Code reads like a senior wrote it.                                                                                                                                                       |
-|   🖥️   | **Tmux Integration**                                     | Full interactive terminal. REPLs, debuggers, TUIs. All live.                                                                                                                                                     |
-|   🔌   | **Claude Code Compatible**                               | Your hooks, commands, skills, MCPs, and plugins? All work here.                                                                                                                                                  |
-|   🎯   | **Skill-Embedded MCPs**                                  | Skills carry their own MCP servers. No context bloat.                                                                                                                                                            |
-|   📋   | **Prometheus Planner**                                   | Interview-mode strategic planning before any execution.                                                                                                                                                          |
-|   🔍   | **`/init-deep`**                                         | Auto-generates hierarchical `AGENTS.md` files throughout your project. Great for both token efficiency and your agent's performance                                                                              |
+|       | Fitur                                                    | Apa yang dilakukan                                                                                                                                                                                                          |
+| :---: | :------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   🤖   | **Discipline Agents**                                    | Sisyphus mengorkestrasi Hephaestus, Oracle, Librarian, Explore. Satu tim AI penuh yang bekerja secara paralel.                                                                                                              |
+|   ⚡   | **`ultrawork` / `ulw`**                                  | Satu kata. Semua agent aktif. Tidak berhenti sampai selesai.                                                                                                                                                                |
+|   🚪   | **[IntentGate](https://factory.ai/news/terminal-bench)** | Menganalisis intent asli user sebelum mengklasifikasikan atau bertindak. Tidak ada lagi salah tafsir literal.                                                                                                               |
+|   🔗   | **Hash-Anchored Edit Tool**                              | Hash konten `LINE#ID` memvalidasi setiap perubahan. Zero stale-line errors. Terinspirasi dari [oh-my-pi](https://github.com/can1357/oh-my-pi). [The Harness Problem →](https://blog.can.ac/2026/02/12/the-harness-problem/) |
+|   🛠️   | **LSP + AST-Grep**                                       | Workspace rename, diagnostik sebelum build, rewrite yang sadar AST. Presisi IDE untuk agent.                                                                                                                                |
+|   🧠   | **Background Agents**                                    | Jalankan 5+ spesialis secara paralel. Konteks tetap ramping. Hasil muncul saat siap.                                                                                                                                        |
+|   📚   | **Built-in MCPs**                                        | Exa (web search), Context7 (docs resmi), Grep.app (pencarian GitHub). Selalu aktif.                                                                                                                                         |
+|   🔁   | **Ralph Loop / `/ulw-loop`**                             | Loop yang mereferensikan dirinya sendiri. Tidak berhenti sampai 100% selesai.                                                                                                                                               |
+|   ✅   | **Todo Enforcer**                                        | Agent berhenti bekerja? Sistem akan menariknya kembali. Tugasmu tetap selesai.                                                                                                                                              |
+|   💬   | **Comment Checker**                                      | Tidak ada AI slop di komentar. Kode terbaca seperti ditulis senior engineer.                                                                                                                                                |
+|   🖥️   | **Tmux Integration**                                     | Terminal interaktif penuh. REPL, debugger, TUI. Semua hidup.                                                                                                                                                                |
+|   🔌   | **Claude Code Compatible**                               | Hook, command, skill, MCP, plugin kamu? Semuanya bekerja di sini.                                                                                                                                                           |
+|   🎯   | **Skill-Embedded MCPs**                                  | Skill membawa server MCP-nya sendiri. Tidak membebani konteks.                                                                                                                                                              |
+|   📋   | **Prometheus Planner**                                   | Perencanaan strategis mode interview sebelum eksekusi apa pun.                                                                                                                                                              |
+|   🔍   | **`/init-deep`**                                         | Menghasilkan file hierarkis `AGENTS.md` di seluruh project kamu. Bagus untuk efisiensi token dan performa agent                                                                                                             |
 
 ### Discipline Agents
 
@@ -164,61 +180,61 @@ Even only with following subscriptions, ultrawork will work well (this project i
 <td align="center"><img src=".github/assets/hephaestus.png" height="300" /></td>
 </tr></table>
 
-**Sisyphus** (`claude-opus-4-6` / **`kimi-k2.5`** / **`glm-5`** ) is your main orchestrator. He plans, delegates to specialists, and drives tasks to completion with aggressive parallel execution. He does not stop halfway.
+**Sisyphus** (`claude-opus-4-6` / **`kimi-k2.5`** / **`glm-5`** ) adalah orkestrator utama kamu. Dia merencanakan, mendelegasikan ke spesialis, dan mendorong tugas sampai selesai dengan eksekusi paralel yang agresif. Dia tidak berhenti di tengah jalan.
 
-**Hephaestus** (`gpt-5.4`) is your autonomous deep worker. Give him a goal, not a recipe. He explores the codebase, researches patterns, and executes end-to-end without hand-holding. *The Legitimate Craftsman.*
+**Hephaestus** (`gpt-5.4`) adalah pekerja mandiri mendalam kamu. Beri dia tujuan, bukan resep. Dia menjelajahi codebase, meneliti pola, dan mengeksekusi end-to-end tanpa perlu banyak dipandu. *Sang Tukang yang Sah.*
 
-**Prometheus** (`claude-opus-4-6` / **`kimi-k2.5`** / **`glm-5`** ) is your strategic planner. Interview mode: it questions, identifies scope, and builds a detailed plan before a single line of code is touched.
+**Prometheus** (`claude-opus-4-6` / **`kimi-k2.5`** / **`glm-5`** ) adalah perencana strategis kamu. Mode interview: dia bertanya, mengidentifikasi scope, dan membangun rencana detail sebelum satu baris kode pun disentuh.
 
-Every agent is tuned to its model's specific strengths. No manual model-juggling. [Learn more →](docs/guide/overview.md)
+Setiap agent disetel untuk kekuatan spesifik modelnya. Tidak perlu mengutak-atik model secara manual. [Pelajari lebih lanjut →](docs/guide/overview-id.md)
 
-> Anthropic [blocked OpenCode because of us.](https://x.com/thdxr/status/2010149530486911014) That's why Hephaestus is called "The Legitimate Craftsman." The irony is intentional.
+> Anthropic [memblokir OpenCode karena kami.](https://x.com/thdxr/status/2010149530486911014) Itulah sebabnya Hephaestus disebut "Sang Tukang yang Sah." Ironinya memang disengaja.
 >
-> We run best on Opus, but Kimi K2.5 + GPT-5.4 already beats vanilla Claude Code. Zero config needed.
+> Kami berjalan paling baik di Opus, tetapi Kimi K2.5 + GPT-5.4 sudah mengalahkan Claude Code biasa. Tidak perlu konfigurasi apa pun.
 
-### Agent Orchestration
+### Orkestrasi Agent
 
-When Sisyphus delegates to a subagent, it doesn't pick a model. It picks a **category**. The category maps automatically to the right model:
+Saat Sisyphus mendelegasikan ke subagent, dia tidak memilih model. Dia memilih **kategori**. Kategori itu otomatis dipetakan ke model yang tepat:
 
-| Category             | What it's for                      |
+| Kategori             | Untuk apa                          |
 | :------------------- | :--------------------------------- |
-| `visual-engineering` | Frontend, UI/UX, design            |
-| `deep`               | Autonomous research + execution    |
-| `quick`              | Single-file changes, typos         |
-| `ultrabrain`         | Hard logic, architecture decisions |
+| `visual-engineering` | Frontend, UI/UX, desain            |
+| `deep`               | Riset + eksekusi mandiri           |
+| `quick`              | Perubahan satu file, typo          |
+| `ultrabrain`         | Logika sulit, keputusan arsitektur |
 
-Agent says what kind of work. Harness picks the right model. `ultrabrain` now routes to GPT-5.4 xhigh by default. You touch nothing.
+Agent memberi tahu jenis kerja yang dibutuhkan. Harness memilih model yang tepat. `ultrabrain` sekarang diarahkan ke GPT-5.4 xhigh secara default. Kamu tidak perlu menyentuh apa pun.
 
-### Claude Code Compatibility
+### Kompatibilitas Claude Code
 
-You dialed in your Claude Code setup. Good.
+Kamu sudah menyiapkan Claude Code-mu. Bagus.
 
-Every hook, command, skill, MCP, plugin works here unchanged. Full compatibility, including plugins.
+Semua hook, command, skill, MCP, dan plugin bekerja di sini tanpa perubahan. Kompatibilitas penuh, termasuk plugin.
 
-### World-Class Tools for Your Agents
+### Tools Kelas Dunia untuk Agent Kamu
 
-LSP, AST-Grep, Tmux, MCP actually integrated, not duct-taped together.
+LSP, AST-Grep, Tmux, dan MCP benar-benar terintegrasi, bukan ditempel seadanya.
 
-- **LSP**: `lsp_rename`, `lsp_goto_definition`, `lsp_find_references`, `lsp_diagnostics`. IDE precision for every agent
-- **AST-Grep**: Pattern-aware code search and rewriting across 25 languages
-- **Tmux**: Full interactive terminal. REPLs, debuggers, TUI apps. Your agent stays in session
-- **MCP**: Web search, official docs, GitHub code search. All baked in
+- **LSP**: `lsp_rename`, `lsp_goto_definition`, `lsp_find_references`, `lsp_diagnostics`. Presisi ala IDE untuk setiap agent
+- **AST-Grep**: Pencarian dan penulisan ulang kode yang paham pola di 25 bahasa
+- **Tmux**: Terminal interaktif penuh. REPL, debugger, aplikasi TUI. Agent tetap berada dalam sesi
+- **MCP**: Web search, dokumentasi resmi, pencarian kode GitHub. Semua sudah bawaan
 
 ### Skill-Embedded MCPs
 
-MCP servers eat your context budget. We fixed that.
+Server MCP memakan jatah konteksmu. Kami memperbaikinya.
 
-Skills bring their own MCP servers. Spin up on-demand, scoped to task, gone when done. Context window stays clean.
+Skill membawa server MCP sendiri. Diaktifkan saat dibutuhkan, dibatasi ke tugas, lalu hilang setelah selesai. Window konteks tetap bersih.
 
-### Codes Better. Hash-Anchored Edits
+### Kode Lebih Baik. Hash-Anchored Edits
 
-The harness problem is real. Most agent failures aren't the model. It's the edit tool.
+Harness problem itu nyata. Kebanyakan kegagalan agent bukan karena modelnya. Masalahnya ada pada edit tool.
 
-> *"None of these tools give the model a stable, verifiable identifier for the lines it wants to change... They all rely on the model reproducing content it already saw. When it can't - and it often can't - the user blames the model."*
+> *"Tidak satu pun dari tools ini memberi model pengenal stabil yang bisa diverifikasi untuk baris yang ingin diubah... Mereka semua bergantung pada model untuk mereproduksi konten yang sudah pernah ia lihat. Ketika tidak bisa — dan sering kali memang tidak bisa — pengguna menyalahkan modelnya."*
 >
 > <br/>- [Can Bölük, The Harness Problem](https://blog.can.ac/2026/02/12/the-harness-problem/)
 
-Inspired by [oh-my-pi](https://github.com/can1357/oh-my-pi), we implemented **Hashline**. Every line the agent reads comes back tagged with a content hash:
+Terinspirasi dari [oh-my-pi](https://github.com/can1357/oh-my-pi), kami mengimplementasikan **Hashline**. Setiap baris yang dibaca agent dikembalikan dengan hash konten:
 
 ```
 11#VK| function hello() {
@@ -226,168 +242,167 @@ Inspired by [oh-my-pi](https://github.com/can1357/oh-my-pi), we implemented **Ha
 33#MB| }
 ```
 
-The agent edits by referencing those tags. If the file changed since the last read, the hash won't match and the edit is rejected before corruption. No whitespace reproduction. No stale-line errors.
+Agent mengedit dengan merujuk tag itu. Jika file berubah sejak pembacaan terakhir, hash tidak akan cocok dan edit akan ditolak sebelum terjadi korupsi. Tidak perlu mereproduksi whitespace. Tidak ada stale-line error.
 
-Grok Code Fast 1: **6.7% → 68.3%** success rate. Just from changing the edit tool.
+Grok Code Fast 1: **6.7% → 68.3%** tingkat keberhasilan. Hanya dari mengganti edit tool.
 
-### Deep Initialization. `/init-deep`
+### Inisialisasi Mendalam. `/init-deep`
 
-Run `/init-deep`. It generates hierarchical `AGENTS.md` files:
+Jalankan `/init-deep`. Ini menghasilkan file `AGENTS.md` hierarkis:
 
 ```
 project/
-├── AGENTS.md              ← project-wide context
+├── AGENTS.md              ← konteks seluruh project
 ├── src/
-│   ├── AGENTS.md          ← src-specific context
+│   ├── AGENTS.md          ← konteks khusus src
 │   └── components/
-│       └── AGENTS.md      ← component-specific context
+│       └── AGENTS.md      ← konteks khusus komponen
 ```
 
-Agents auto-read relevant context. Zero manual management.
+Agent membaca konteks yang relevan secara otomatis. Tanpa pengelolaan manual.
 
 ### Planning. Prometheus
 
-Complex task? Don't prompt and pray.
+Tugas kompleks? Jangan cuma prompt lalu berdoa.
 
-`/start-work` calls Prometheus. **Interviews you like a real engineer**, identifies scope and ambiguities, builds a verified plan before touching code. Agent knows what it's building before it starts.
+`/start-work` memanggil Prometheus. **Dia mewawancarai kamu seperti engineer sungguhan**, mengidentifikasi scope dan ambiguitas, lalu menyusun rencana yang tervalidasi sebelum menyentuh kode. Agent tahu apa yang dibangun sebelum mulai.
 
 ### Skills
 
-Skills aren't just prompts. Each brings:
+Skills bukan sekadar prompt. Masing-masing membawa:
 
-- Domain-tuned system instructions
-- Embedded MCP servers, on-demand
-- Scoped permissions. Agents stay in bounds
+- Instruction system yang disetel untuk domain tertentu
+- Server MCP tertanam, sesuai kebutuhan
+- Permission yang dibatasi. Agent tetap berada dalam batas
 
-Built-ins: `playwright` (browser automation), `git-master` (atomic commits, rebase surgery), `frontend-ui-ux` (design-first UI).
+Built-in: `playwright` (otomasi browser), `git-master` (atomic commits, rebase surgery), `frontend-ui-ux` (UI yang berangkat dari desain).
 
-Add your own: `.opencode/skills/*/SKILL.md` or `~/.config/opencode/skills/*/SKILL.md`.
+Tambahkan milikmu sendiri: `.opencode/skills/*/SKILL.md` atau `~/.config/opencode/skills/*/SKILL.md`.
 
-**Want the full feature breakdown?** See the **[Features Documentation](docs/reference/features.md)** for agents, hooks, tools, MCPs, and everything else in detail.
+**Ingin rincian fitur lengkap?** Lihat **[Features Documentation](docs/reference/features-id.md)** untuk agent, hook, tools, MCP, dan semuanya secara detail.
 
 ---
 
-> **New to oh-my-opencode?** Read the **[Overview](docs/guide/overview.md)** to understand what you have, or check the **[Orchestration Guide](docs/guide/orchestration.md)** for how agents collaborate.
+> **Baru mengenal oh-my-opencode?** Baca **[Overview](docs/guide/overview-id.md)** untuk memahami apa yang kamu punya, atau cek **[Orchestration Guide](docs/guide/orchestration-id.md)** untuk melihat bagaimana para agent berkolaborasi.
 
-## Uninstallation
+## Penghapusan
 
-To remove oh-my-opencode:
+Untuk menghapus oh-my-opencode:
 
-1. **Remove the plugin from your OpenCode config**
+1. **Hapus plugin dari config OpenCode kamu**
 
-   Edit `~/.config/opencode/opencode.json` (or `opencode.jsonc`) and remove either `"oh-my-openagent"` or the legacy `"oh-my-opencode"` entry from the `plugin` array:
+   Edit `~/.config/opencode/opencode.json` (atau `opencode.jsonc`) dan hapus entri `"oh-my-openagent"` atau entri lama `"oh-my-opencode"` dari array `plugin`:
 
    ```bash
-   # Using jq
+   # Menggunakan jq
    jq '.plugin = [.plugin[] | select(. != "oh-my-openagent" and . != "oh-my-opencode")]' \
        ~/.config/opencode/opencode.json > /tmp/oc.json && \
        mv /tmp/oc.json ~/.config/opencode/opencode.json
    ```
 
-2. **Remove configuration files (optional)**
+2. **Hapus file konfigurasi (opsional)**
 
    ```bash
-   # Remove plugin config files recognized during the compatibility window
+   # Hapus file config plugin yang dikenali selama masa kompatibilitas
    rm -f ~/.config/opencode/oh-my-openagent.jsonc ~/.config/opencode/oh-my-openagent.json \
          ~/.config/opencode/oh-my-opencode.jsonc ~/.config/opencode/oh-my-opencode.json
 
-   # Remove project config (if exists)
+   # Hapus config project (jika ada)
    rm -f .opencode/oh-my-openagent.jsonc .opencode/oh-my-openagent.json \
          .opencode/oh-my-opencode.jsonc .opencode/oh-my-opencode.json
    ```
 
-3. **Verify removal**
+3. **Verifikasi penghapusan**
 
    ```bash
    opencode --version
-   # Plugin should no longer be loaded
+   # Plugin seharusnya tidak lagi dimuat
    ```
 
-## Features
+## Fitur
 
-Features you'll think should've always existed. Once you use them, you can't go back.
+Fitur-fitur yang rasanya memang seharusnya sudah ada dari dulu. Begitu kamu memakainya, sulit untuk kembali.
 
-See full [Features Documentation](docs/reference/features.md).
+Lihat [Features Documentation](docs/reference/features-id.md) lengkap.
 
-**Quick Overview:**
-- **Agents**: Sisyphus (the main agent), Prometheus (planner), Oracle (architecture/debugging), Librarian (docs/code search), Explore (fast codebase grep), Multimodal Looker
-- **Background Agents**: Run multiple agents in parallel like a real dev team
-- **LSP & AST Tools**: Refactoring, rename, diagnostics, AST-aware code search
-- **Hash-anchored Edit Tool**: `LINE#ID` references validate content before applying every change. Surgical edits, zero stale-line errors
-- **Context Injection**: Auto-inject AGENTS.md, README.md, conditional rules
-- **Claude Code Compatibility**: Full hook system, commands, skills, agents, MCPs
-- **Built-in MCPs**: websearch (Exa), context7 (docs), grep_app (GitHub search)
-- **Session Tools**: List, read, search, and analyze session history
-- **Productivity Features**: Ralph Loop, Todo Enforcer, Comment Checker, Think Mode, and more
-- **Doctor Command**: Built-in diagnostics (`bunx oh-my-opencode doctor`) verify plugin registration, config, models, and environment
-- **Model Fallbacks**: `fallback_models` can mix plain model strings with per-fallback object settings in the same array
-- **File Prompts**: Load prompts from files with `file://` support in agent configurations
-- **Session Recovery**: Automatic recovery from session errors, context window limits, and API failures
-- **Model Setup**: Agent-model matching is built into the [Installation Guide](docs/guide/installation.md#step-5-understand-your-model-setup)
+**Gambaran singkat:**
+- **Agents**: Sisyphus (agent utama), Prometheus (planner), Oracle (arsitektur/debugging), Librarian (docs/pencarian kode), Explore (grep codebase cepat), Multimodal Looker
+- **Background Agents**: Jalankan banyak agent paralel seperti tim dev sungguhan
+- **LSP & AST Tools**: Refactoring, rename, diagnostics, pencarian kode yang paham AST
+- **Hash-anchored Edit Tool**: Referensi `LINE#ID` memvalidasi konten sebelum setiap perubahan diterapkan. Edit bedah, tanpa stale-line error
+- **Context Injection**: Auto-inject `AGENTS.md`, `README.md`, dan rules kondisional
+- **Claude Code Compatibility**: Sistem hook, command, skill, agent, MCP penuh
+- **Built-in MCPs**: websearch (Exa), context7 (docs), grep_app (pencarian GitHub)
+- **Session Tools**: List, read, search, dan analisis riwayat sesi
+- **Productivity Features**: Ralph Loop, Todo Enforcer, Comment Checker, Think Mode, dan lainnya
+- **Doctor Command**: Diagnostik bawaan (`bunx oh-my-opencode doctor`) memverifikasi pendaftaran plugin, config, model, dan environment
+- **Model Fallbacks**: `fallback_models` bisa mencampur string model biasa dengan setting object per fallback dalam array yang sama
+- **File Prompts**: Memuat prompt dari file dengan dukungan `file://` di konfigurasi agent
+- **Session Recovery**: Pemulihan otomatis dari error sesi, batas window konteks, dan kegagalan API
+- **Model Setup**: Pencocokan agent-model sudah menjadi bagian dari [Installation Guide](docs/guide/installation-id.md#langkah-5-pahami-setup-model-kamu)
 
-## Configuration
+## Konfigurasi
 
-Opinionated defaults, adjustable if you insist.
+Default yang tegas, tapi tetap bisa diubah kalau kamu memang mau.
 
-See [Configuration Documentation](docs/reference/configuration.md).
+Lihat [Configuration Documentation](docs/reference/configuration-id.md).
 
-**Quick Overview:**
-- **Config Locations**: The compatibility layer recognizes both `oh-my-openagent.json[c]` and legacy `oh-my-opencode.json[c]` plugin config files. Existing installs still commonly use the legacy basename.
-- **JSONC Support**: Comments and trailing commas supported
-- **Agents**: Override models, temperatures, prompts, and permissions for any agent
-- **Built-in Skills**: `playwright` (browser automation), `git-master` (atomic commits)
-- **Sisyphus Agent**: Main orchestrator with Prometheus (Planner) and Metis (Plan Consultant)
-- **Background Tasks**: Configure concurrency limits per provider/model
-- **Categories**: Domain-specific task delegation (`visual`, `business-logic`, custom)
-- **Hooks**: 25+ built-in hooks, all configurable via `disabled_hooks`
-- **MCPs**: Built-in websearch (Exa), context7 (docs), grep_app (GitHub search)
-- **LSP**: Full LSP support with refactoring tools
-- **Experimental**: Aggressive truncation, auto-resume, and more
+**Gambaran singkat:**
+- **Config Locations**: Compatibility layer mengenali file config plugin `oh-my-openagent.json[c]` dan juga `oh-my-opencode.json[c]` yang lama. Instalasi yang sudah ada masih sering memakai basename lama.
+- **JSONC Support**: Komentar dan trailing comma didukung
+- **Agents**: Override model, temperature, prompt, dan permission untuk agen apa pun
+- **Built-in Skills**: `playwright` (otomasi browser), `git-master` (atomic commits)
+- **Sisyphus Agent**: Orkestrator utama dengan Prometheus (Planner) dan Metis (Plan Consultant)
+- **Background Tasks**: Konfigurasi batas concurrency per provider/model
+- **Categories**: Delegasi tugas spesifik domain (`visual`, `business-logic`, custom)
+- **Hooks**: 25+ hook bawaan, semuanya bisa dikonfigurasi lewat `disabled_hooks`
+- **MCPs**: Built-in websearch (Exa), context7 (docs), grep_app (pencarian GitHub)
+- **LSP**: Dukungan LSP penuh dengan tool refactoring
+- **Experimental**: Aggressive truncation, pemulihan otomatis, dan lainnya
 
+## Catatan Penulis
 
-## Author's Note
-
-**Want the philosophy?** Read the [Ultrawork Manifesto](docs/manifesto.md).
+**Ingin baca manifestnya?** Baca [Ultrawork Manifesto](docs/manifesto-id.md).
 
 ---
 
-I burned through $24K in LLM tokens on personal projects. Tried every tool. Configured everything to death. OpenCode won.
+Saya menghabiskan $24K token LLM untuk proyek pribadi. Mencoba setiap tool. Mengonfigurasi semuanya sampai lelah. OpenCode menang.
 
-Every problem I hit, the fix is baked into this plugin. Install and go.
+Setiap masalah yang saya temui, solusinya sudah tertanam di plugin ini. Pasang lalu pakai.
 
-If OpenCode is Debian/Arch, OmO is Ubuntu/[Omarchy](https://omarchy.org/).
+Kalau OpenCode itu Debian/Arch, OmO itu Ubuntu/[Omarchy](https://omarchy.org/).
 
-Heavy influence from [AmpCode](https://ampcode.com) and [Claude Code](https://code.claude.com/docs/overview). Features ported, often improved. Still building. It's **Open**Code.
+Banyak dipengaruhi oleh [AmpCode](https://ampcode.com) dan [Claude Code](https://code.claude.com/docs/overview). Fitur-fitur dipindahkan, sering kali ditingkatkan. Masih terus dibangun. Ini adalah **Open**Code.
 
-Other harnesses promise multi-model orchestration. We ship it. Stability too. And features that actually work.
+Harness lain menjanjikan orkestrasi multi-model. Kami mengirimkannya. Stabilitas juga. Dan fitur yang benar-benar bekerja.
 
-I'm this project's most obsessive user:
-- Which model has the sharpest logic?
-- Who's the debugging god?
-- Who writes the best prose?
-- Who dominates frontend?
-- Who owns backend?
-- What's fastest for daily driving?
-- What are competitors shipping?
+Saya adalah pengguna paling obsesif dari proyek ini:
+- Model mana yang paling tajam logikanya?
+- Siapa dewa debugging?
+- Siapa yang menulis prosa terbaik?
+- Siapa yang paling dominan di frontend?
+- Siapa yang menguasai backend?
+- Mana yang paling cepat untuk dipakai harian?
+- Apa yang sedang dirilis para kompetitor?
 
-This plugin is the distillation. Take the best. Got improvements? PRs welcome.
+Plugin ini adalah hasil distilasinya. Ambil yang terbaik. Punya perbaikan? PR sangat diterima.
 
-**Stop agonizing over harness choices.**
-**I'll research, steal the best, and ship it here.**
+**Berhenti memikirkan pilihan harness sampai stres.**
+**Saya akan riset, mencontek yang terbaik, dan mengirimkannya ke sini.**
 
-Sounds arrogant? Have a better way? Contribute. You're welcome.
+Terdengar arogan? Punya cara yang lebih baik? Kontribusi saja. Kamu dipersilakan.
 
-No affiliation with any project/model mentioned. Just personal experimentation.
+Tidak ada afiliasi dengan proyek/model mana pun yang disebut. Hanya eksperimen pribadi.
 
-99% of this project was built with OpenCode. I don't really know TypeScript. **But I personally reviewed and largely rewrote this doc.**
+99% proyek ini dibangun dengan OpenCode. Saya sebenarnya tidak terlalu paham TypeScript. **Tapi saya pribadi meninjau dan sebagian besar menulis ulang dokumen ini.**
 
-## Loved by professionals at
+## Disukai oleh profesional di
 
 - [Indent](https://indentcorp.com)
-  - Making Spray - influencer marketing solution, vovushop - crossborder commerce platform, vreview - ai commerce review marketing solution
+  - Membuat Spray - solusi influencer marketing, vovushop - platform crossborder commerce, vreview - solusi marketing review commerce berbasis AI
 - [Google](https://google.com)
 - [Microsoft](https://microsoft.com)
 - [ELESTYLE](https://elestyle.jp)
-  - Making elepay - multi-mobile payment gateway, OneQR - mobile application SaaS for cashless solutions
+  - Making elepay - multi-mobile payment gateway, OneQR - SaaS aplikasi mobile untuk solusi cashless
 
-*Special thanks to [@junhoyeo](https://github.com/junhoyeo) for this amazing hero image.*
+*Terima kasih khusus kepada [@junhoyeo](https://github.com/junhoyeo) untuk hero image yang luar biasa ini.*
